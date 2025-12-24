@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Home</title>
+
+<!-- GOOGLE FONT (VINTAGE + CHALKY) -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: #0b1f3a;
+  color: #f4d35e;
+  font-family: 'Patrick Hand', cursive;
+  text-align: center;
+}
+
+/* POPUP */
+#popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11,31,58,0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#popup-box {
+  background: #102a4c;
+  padding: 40px;
+  border-radius: 15px;
+  font-size: 28px;
+  box-shadow: 0 0 30px black;
+}
+
+#popup button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #f4d35e;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* HEADER */
+header {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  margin-top: 40px;
+  letter-spacing: 3px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 50px 20px;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #9bd1ff;
+}
+
+/* BOOK IMAGE */
+.book img {
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px black;
+  cursor: pointer;
+}
+
+.book img:hover {
+  transform: scale(1.05);
+}
+
+/* LINKS */
+a {
+  color: #f4d35e;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: gray;
+  padding: 20px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- POPUP MESSAGE -->
+<div id="popup">
+  <div id="popup-box">
+    ✦ Your Home ✦ <br>
+    where you feel home vibes ★
+    <br>
+    <button onclick="document.getElementById('popup').style.display='none'">
+      Enter
+    </button>
+  </div>
+</div>
+
+<!-- BRAND NAME -->
+<header>Your Home</header>
+
+<!-- PDF CORNER -->
+<div class="section book">
+  <h2>Read • Pause • Write</h2>
+  <a href="PASTE_PDF_LINK_HERE" target="_blank">
+    <img src="cover.jpg" alt="Notebook PDF">
+  </a>
+  <p>Tap the cover to open your space</p>
+</div>
+
+<!-- STICKER CORNER -->
+<div class="section">
+  <h2>Sticker Corner</h2>
+  <p>Little joys you can save & print</p>
+</div>
+
+<!-- PLAYLIST CORNER -->
+<div class="section">
+  <h2>Playlist Corner</h2>
+  <a href="PASTE_PLAYLIST_LINK" target="_blank">Soft sounds for slow days</a>
+</div>
+
+<!-- SOCIAL CORNER -->
+<div class="section">
+  <h2>Find Me</h2>
+  <a href="INSTAGRAM_LINK">Instagram</a> |
+  <a href="YOUTUBE_LINK">YouTube</a>
+</div>
+
+<footer>
+  © Your Home • A quiet place on the internet
+</footer>
+
+</body>
+</html>
